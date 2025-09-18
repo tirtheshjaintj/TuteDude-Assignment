@@ -1,4 +1,3 @@
-````markdown
 # Focus & Object Detection in Video Interviews
 
 > **Project:** Focus & Object Detection in Video Interviews (Tutedude SDE Assignment)
